@@ -98,7 +98,6 @@ Roles: el **cirujano dentista** puede ver, crear y modificar fichas y gestionar 
 
 ## Cuidados de seguridad
 
-- **No subir a GitHub** el archivo `.env` ni los respaldos. El archivo `.gitignore` ya los excluye; compruébalo antes de cada subida con `git status`.
 - **Guardar la clave `APP_KEY`** del archivo `.env` aparte y en un lugar seguro. Los campos cifrados (teléfono, correo, diagnósticos, etc.) no se pueden leer sin ella, y **no** va dentro de los respaldos.
 - Los respaldos (`storage\app\private\respaldos`) y las imágenes (`storage\app\private\adjuntos`) contienen información de salud: no enviarlos por correo ni subirlos a servicios en línea. Las imágenes **no** van dentro del respaldo de la base de datos; hay que copiar esa carpeta aparte.
 - Usar solo datos ficticios en el prototipo.
